@@ -1,0 +1,404 @@
+{
+  "orders": [
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_001"},
+          "order_number": {"S": "ORD-000001"},
+          "order_date": {"S": "2025-07-25"},
+          "user_name": {"S": "Alice Johnson"},
+          "order_status": {"S": "delivered"},
+          "total_amount": {"N": "149.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "123 Main St"}, "city": {"S": "Seattle"}, "state": {"S": "WA"}, "zip_code": {"S": "98101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-001"}, "product_name": {"S": "Wireless Headphones"}, "quantity": {"N": "1"}, "unit_price": {"N": "149.99"}}}]},
+          "created_at": {"S": "2025-07-25T09:15:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_002"},
+          "order_number": {"S": "ORD-000002"},
+          "order_date": {"S": "2025-07-25"},
+          "user_name": {"S": "Bob Smith"},
+          "order_status": {"S": "shipped"},
+          "total_amount": {"N": "89.50"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "456 Oak Ave"}, "city": {"S": "Portland"}, "state": {"S": "OR"}, "zip_code": {"S": "97201"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-002"}, "product_name": {"S": "Bluetooth Speaker"}, "quantity": {"N": "1"}, "unit_price": {"N": "89.50"}}}]},
+          "created_at": {"S": "2025-07-25T10:30:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_003"},
+          "order_number": {"S": "ORD-000003"},
+          "order_date": {"S": "2025-07-26"},
+          "user_name": {"S": "Carol Davis"},
+          "order_status": {"S": "processing"},
+          "total_amount": {"N": "299.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "789 Pine St"}, "city": {"S": "San Francisco"}, "state": {"S": "CA"}, "zip_code": {"S": "94102"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-003"}, "product_name": {"S": "Smart Watch"}, "quantity": {"N": "1"}, "unit_price": {"N": "299.99"}}}]},
+          "created_at": {"S": "2025-07-26T11:45:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_001"},
+          "order_number": {"S": "ORD-000004"},
+          "order_date": {"S": "2025-07-26"},
+          "user_name": {"S": "Alice Johnson"},
+          "order_status": {"S": "delivered"},
+          "total_amount": {"N": "45.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "123 Main St"}, "city": {"S": "Seattle"}, "state": {"S": "WA"}, "zip_code": {"S": "98101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-004"}, "product_name": {"S": "Phone Case"}, "quantity": {"N": "2"}, "unit_price": {"N": "22.99"}}}]},
+          "created_at": {"S": "2025-07-26T14:20:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_004"},
+          "order_number": {"S": "ORD-000005"},
+          "order_date": {"S": "2025-07-27"},
+          "user_name": {"S": "David Wilson"},
+          "order_status": {"S": "cancelled"},
+          "total_amount": {"N": "199.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "321 Elm St"}, "city": {"S": "Austin"}, "state": {"S": "TX"}, "zip_code": {"S": "73301"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-005"}, "product_name": {"S": "Tablet"}, "quantity": {"N": "1"}, "unit_price": {"N": "199.99"}}}]},
+          "created_at": {"S": "2025-07-27T08:10:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_005"},
+          "order_number": {"S": "ORD-000006"},
+          "order_date": {"S": "2025-07-27"},
+          "user_name": {"S": "Emma Brown"},
+          "order_status": {"S": "shipped"},
+          "total_amount": {"N": "129.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "654 Maple Dr"}, "city": {"S": "Denver"}, "state": {"S": "CO"}, "zip_code": {"S": "80201"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-006"}, "product_name": {"S": "Wireless Mouse"}, "quantity": {"N": "3"}, "unit_price": {"N": "43.33"}}}]},
+          "created_at": {"S": "2025-07-27T16:45:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_002"},
+          "order_number": {"S": "ORD-000007"},
+          "order_date": {"S": "2025-07-28"},
+          "user_name": {"S": "Bob Smith"},
+          "order_status": {"S": "processing"},
+          "total_amount": {"N": "79.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "456 Oak Ave"}, "city": {"S": "Portland"}, "state": {"S": "OR"}, "zip_code": {"S": "97201"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-007"}, "product_name": {"S": "USB Cable"}, "quantity": {"N": "5"}, "unit_price": {"N": "15.99"}}}]},
+          "created_at": {"S": "2025-07-28T12:30:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_006"},
+          "order_number": {"S": "ORD-000008"},
+          "order_date": {"S": "2025-07-28"},
+          "user_name": {"S": "Frank Miller"},
+          "order_status": {"S": "delivered"},
+          "total_amount": {"N": "349.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "987 Cedar Ln"}, "city": {"S": "Miami"}, "state": {"S": "FL"}, "zip_code": {"S": "33101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-008"}, "product_name": {"S": "Gaming Keyboard"}, "quantity": {"N": "1"}, "unit_price": {"N": "349.99"}}}]},
+          "created_at": {"S": "2025-07-28T15:20:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_007"},
+          "order_number": {"S": "ORD-000009"},
+          "order_date": {"S": "2025-07-29"},
+          "user_name": {"S": "Grace Lee"},
+          "order_status": {"S": "shipped"},
+          "total_amount": {"N": "159.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "147 Birch St"}, "city": {"S": "Chicago"}, "state": {"S": "IL"}, "zip_code": {"S": "60601"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-009"}, "product_name": {"S": "Monitor Stand"}, "quantity": {"N": "1"}, "unit_price": {"N": "159.99"}}}]},
+          "created_at": {"S": "2025-07-29T09:00:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_003"},
+          "order_number": {"S": "ORD-000010"},
+          "order_date": {"S": "2025-07-29"},
+          "user_name": {"S": "Carol Davis"},
+          "order_status": {"S": "processing"},
+          "total_amount": {"N": "89.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "789 Pine St"}, "city": {"S": "San Francisco"}, "state": {"S": "CA"}, "zip_code": {"S": "94102"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-010"}, "product_name": {"S": "Desk Lamp"}, "quantity": {"N": "1"}, "unit_price": {"N": "89.99"}}}]},
+          "created_at": {"S": "2025-07-29T13:15:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_008"},
+          "order_number": {"S": "ORD-000011"},
+          "order_date": {"S": "2025-07-25"},
+          "user_name": {"S": "Henry Taylor"},
+          "order_status": {"S": "delivered"},
+          "total_amount": {"N": "249.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "258 Willow Ave"}, "city": {"S": "Boston"}, "state": {"S": "MA"}, "zip_code": {"S": "02101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-011"}, "product_name": {"S": "Webcam"}, "quantity": {"N": "1"}, "unit_price": {"N": "249.99"}}}]},
+          "created_at": {"S": "2025-07-25T17:30:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_009"},
+          "order_number": {"S": "ORD-000012"},
+          "order_date": {"S": "2025-07-26"},
+          "user_name": {"S": "Ivy Anderson"},
+          "order_status": {"S": "cancelled"},
+          "total_amount": {"N": "119.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "369 Spruce St"}, "city": {"S": "Phoenix"}, "state": {"S": "AZ"}, "zip_code": {"S": "85001"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-012"}, "product_name": {"S": "Power Bank"}, "quantity": {"N": "2"}, "unit_price": {"N": "59.99"}}}]},
+          "created_at": {"S": "2025-07-26T19:45:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_010"},
+          "order_number": {"S": "ORD-000013"},
+          "order_date": {"S": "2025-07-27"},
+          "user_name": {"S": "Jack White"},
+          "order_status": {"S": "shipped"},
+          "total_amount": {"N": "399.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "741 Ash Blvd"}, "city": {"S": "Las Vegas"}, "state": {"S": "NV"}, "zip_code": {"S": "89101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-013"}, "product_name": {"S": "Drone"}, "quantity": {"N": "1"}, "unit_price": {"N": "399.99"}}}]},
+          "created_at": {"S": "2025-07-27T21:00:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_001"},
+          "order_number": {"S": "ORD-000014"},
+          "order_date": {"S": "2025-07-28"},
+          "user_name": {"S": "Alice Johnson"},
+          "order_status": {"S": "processing"},
+          "total_amount": {"N": "69.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "123 Main St"}, "city": {"S": "Seattle"}, "state": {"S": "WA"}, "zip_code": {"S": "98101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-014"}, "product_name": {"S": "Screen Protector"}, "quantity": {"N": "3"}, "unit_price": {"N": "23.33"}}}]},
+          "created_at": {"S": "2025-07-28T07:45:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_011"},
+          "order_number": {"S": "ORD-000015"},
+          "order_date": {"S": "2025-07-29"},
+          "user_name": {"S": "Kate Green"},
+          "order_status": {"S": "delivered"},
+          "total_amount": {"N": "179.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "852 Poplar St"}, "city": {"S": "Atlanta"}, "state": {"S": "GA"}, "zip_code": {"S": "30301"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-015"}, "product_name": {"S": "Fitness Tracker"}, "quantity": {"N": "1"}, "unit_price": {"N": "179.99"}}}]},
+          "created_at": {"S": "2025-07-29T11:30:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_004"},
+          "order_number": {"S": "ORD-000016"},
+          "order_date": {"S": "2025-07-25"},
+          "user_name": {"S": "David Wilson"},
+          "order_status": {"S": "shipped"},
+          "total_amount": {"N": "99.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "321 Elm St"}, "city": {"S": "Austin"}, "state": {"S": "TX"}, "zip_code": {"S": "73301"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-016"}, "product_name": {"S": "Car Charger"}, "quantity": {"N": "4"}, "unit_price": {"N": "24.99"}}}]},
+          "created_at": {"S": "2025-07-25T14:15:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_012"},
+          "order_number": {"S": "ORD-000017"},
+          "order_date": {"S": "2025-07-26"},
+          "user_name": {"S": "Liam Clark"},
+          "order_status": {"S": "processing"},
+          "total_amount": {"N": "229.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "963 Hickory Dr"}, "city": {"S": "Nashville"}, "state": {"S": "TN"}, "zip_code": {"S": "37201"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-017"}, "product_name": {"S": "Air Purifier"}, "quantity": {"N": "1"}, "unit_price": {"N": "229.99"}}}]},
+          "created_at": {"S": "2025-07-26T16:20:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_005"},
+          "order_number": {"S": "ORD-000018"},
+          "order_date": {"S": "2025-07-27"},
+          "user_name": {"S": "Emma Brown"},
+          "order_status": {"S": "cancelled"},
+          "total_amount": {"N": "59.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "654 Maple Dr"}, "city": {"S": "Denver"}, "state": {"S": "CO"}, "zip_code": {"S": "80201"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-018"}, "product_name": {"S": "Phone Stand"}, "quantity": {"N": "2"}, "unit_price": {"N": "29.99"}}}]},
+          "created_at": {"S": "2025-07-27T18:50:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_013"},
+          "order_number": {"S": "ORD-000019"},
+          "order_date": {"S": "2025-07-28"},
+          "user_name": {"S": "Mia Rodriguez"},
+          "order_status": {"S": "delivered"},
+          "total_amount": {"N": "189.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "147 Sycamore Ave"}, "city": {"S": "San Diego"}, "state": {"S": "CA"}, "zip_code": {"S": "92101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-019"}, "product_name": {"S": "Coffee Maker"}, "quantity": {"N": "1"}, "unit_price": {"N": "189.99"}}}]},
+          "created_at": {"S": "2025-07-28T20:10:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_006"},
+          "order_number": {"S": "ORD-000020"},
+          "order_date": {"S": "2025-07-29"},
+          "user_name": {"S": "Frank Miller"},
+          "order_status": {"S": "shipped"},
+          "total_amount": {"N": "139.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "987 Cedar Ln"}, "city": {"S": "Miami"}, "state": {"S": "FL"}, "zip_code": {"S": "33101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-020"}, "product_name": {"S": "Bluetooth Earbuds"}, "quantity": {"N": "1"}, "unit_price": {"N": "139.99"}}}]},
+          "created_at": {"S": "2025-07-29T22:25:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_014"},
+          "order_number": {"S": "ORD-000021"},
+          "order_date": {"S": "2025-07-25"},
+          "user_name": {"S": "Noah Martinez"},
+          "order_status": {"S": "processing"},
+          "total_amount": {"N": "279.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "258 Chestnut St"}, "city": {"S": "Philadelphia"}, "state": {"S": "PA"}, "zip_code": {"S": "19101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-021"}, "product_name": {"S": "Electric Kettle"}, "quantity": {"N": "2"}, "unit_price": {"N": "139.99"}}}]},
+          "created_at": {"S": "2025-07-25T06:40:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_007"},
+          "order_number": {"S": "ORD-000022"},
+          "order_date": {"S": "2025-07-26"},
+          "user_name": {"S": "Grace Lee"},
+          "order_status": {"S": "delivered"},
+          "total_amount": {"N": "49.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "147 Birch St"}, "city": {"S": "Chicago"}, "state": {"S": "IL"}, "zip_code": {"S": "60601"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-022"}, "product_name": {"S": "Notebook Set"}, "quantity": {"N": "5"}, "unit_price": {"N": "9.99"}}}]},
+          "created_at": {"S": "2025-07-26T08:55:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_015"},
+          "order_number": {"S": "ORD-000023"},
+          "order_date": {"S": "2025-07-27"},
+          "user_name": {"S": "Olivia Garcia"},
+          "order_status": {"S": "cancelled"},
+          "total_amount": {"N": "319.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "369 Walnut Dr"}, "city": {"S": "Houston"}, "state": {"S": "TX"}, "zip_code": {"S": "77001"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-023"}, "product_name": {"S": "Robot Vacuum"}, "quantity": {"N": "1"}, "unit_price": {"N": "319.99"}}}]},
+          "created_at": {"S": "2025-07-27T10:35:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_008"},
+          "order_number": {"S": "ORD-000024"},
+          "order_date": {"S": "2025-07-28"},
+          "user_name": {"S": "Henry Taylor"},
+          "order_status": {"S": "shipped"},
+          "total_amount": {"N": "89.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "258 Willow Ave"}, "city": {"S": "Boston"}, "state": {"S": "MA"}, "zip_code": {"S": "02101"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-024"}, "product_name": {"S": "Wireless Charger"}, "quantity": {"N": "1"}, "unit_price": {"N": "89.99"}}}]},
+          "created_at": {"S": "2025-07-28T12:50:00Z"}
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "user_id": {"S": "user_016"},
+          "order_number": {"S": "ORD-000025"},
+          "order_date": {"S": "2025-07-29"},
+          "user_name": {"S": "Paul Thompson"},
+          "order_status": {"S": "processing"},
+          "total_amount": {"N": "199.99"},
+          "currency": {"S": "USD"},
+          "shipping_address": {"M": {"street": {"S": "741 Magnolia St"}, "city": {"S": "New Orleans"}, "state": {"S": "LA"}, "zip_code": {"S": "70112"}, "country": {"S": "US"}}},
+          "items": {"L": [{"M": {"product_id": {"S": "PROD-025"}, "product_name": {"S": "Smart Thermostat"}, "quantity": {"N": "1"}, "unit_price": {"N": "199.99"}}}]},
+          "created_at": {"S": "2025-07-29T14:05:00Z"}
+        }
+      }
+    }
+  ]
+}
